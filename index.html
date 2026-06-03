@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website for Diksha Shandil, BCA student at Bahra University, Shimla Hills."
+    />
+    <title>Diksha Shandil | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Diksha Shandil home">
+          <span class="brand-mark">DS</span>
+          <span>Diksha</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+            <span class="sun-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Personal Portfolio</p>
+          <h1 id="hero-title">Diksha Shandil</h1>
+          <p class="hero-role">BCA Student at Bahra University, Shimla Hills</p>
+          <p class="tagline">Passionate about technology, programming, and continuous learning.</p>
+
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="btn primary" href="#portfolio">View Portfolio</a>
+            <a class="btn secondary" href="#contact">Contact Me</a>
+            <a class="btn ghost" href="resume-diksha-shandil.txt" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Profile highlight">
+          <div class="portrait-card">
+            <img src="assets/diksha-portrait.png" alt="Illustrated portrait of a student working with technology" />
+            <div class="portrait-caption">
+              <strong>Learning Today</strong>
+              <span>Building tomorrow with code</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">A student growing from science into software.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-copy reveal">
+            <p>
+              I am Diksha Shandil, a BCA student at Bahra University, Shimla Hills. I completed my
+              schooling at Government Model Senior Secondary School, Khalag.
+            </p>
+            <p>
+              Coming from a medical background, I developed an interest in technology and
+              programming. I enjoy learning new skills and exploring software development.
+            </p>
+          </article>
+
+          <div class="quick-facts reveal" aria-label="Quick facts">
+            <div>
+              <span>Focus</span>
+              <strong>Programming</strong>
+            </div>
+            <div>
+              <span>Location</span>
+              <strong>Himachal Pradesh</strong>
+            </div>
+            <div>
+              <span>Goal</span>
+              <strong>Software Development</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>BCA</h3>
+              <p>Bahra University, Shimla Hills</p>
+              <span>Pursuing</span>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>12th - Medical</h3>
+              <p>Government Model Senior Secondary School, Khalag</p>
+              <span>79%</span>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>10th</h3>
+              <p>Government Model Senior Secondary School, Khalag</p>
+              <span>93%</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="portfolio-title">Student Highlights</h2>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="highlight-card achievement reveal">
+            <span class="card-icon" aria-hidden="true">1</span>
+            <h3>First Position</h3>
+            <p>District Level Declamation Competition</p>
+          </article>
+          <article class="highlight-card reveal">
+            <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Programming Practice</h3>
+            <p>Building fundamentals in C, HTML, CSS, and Python.</p>
+          </article>
+          <article class="highlight-card reveal">
+            <span class="card-icon" aria-hidden="true">AI</span>
+            <h3>Curious Learner</h3>
+            <p>Exploring modern technology and software development step by step.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Technical and communication strengths.</h2>
+        </div>
+        <div class="skills-list reveal" aria-label="Skills list">
+          <span>C Programming</span>
+          <span>Python Learning</span>
+          <span>HTML &amp; CSS</span>
+          <span>Communication Skills</span>
+          <span>Public Speaking</span>
+          <span>Teamwork</span>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's connect.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-panel reveal">
+            <a class="contact-link" href="mailto:your-email@example.com">
+              <span class="contact-icon">@</span>
+              <span>
+                <small>Email</small>
+                your-email@example.com
+              </span>
+            </a>
+            <a class="contact-link" href="tel:+91XXXXXXXXXX">
+              <span class="contact-icon">P</span>
+              <span>
+                <small>Phone</small>
+                +91 XXXXXXXXXX
+              </span>
+            </a>
+            <a class="contact-link" href="https://t.me/yourtelegram" target="_blank" rel="noreferrer">
+              <span class="contact-icon">T</span>
+              <span>
+                <small>Telegram</small>
+                @yourtelegram
+              </span>
+            </a>
+            <a class="contact-link" href="https://github.com/yourgithub" target="_blank" rel="noreferrer">
+              <span class="contact-icon">GH</span>
+              <span>
+                <small>GitHub</small>
+                github.com/yourgithub
+              </span>
+            </a>
+            <p class="location">Himachal Pradesh, India</p>
+          </div>
+
+          <form class="contact-form reveal" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Diksha Shandil. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

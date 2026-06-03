@@ -1,0 +1,30 @@
+Diksha Shandil
+BCA Student at Bahra University, Shimla Hills
+
+Location: Himachal Pradesh, India
+Email: your-email@example.com
+Phone: +91 XXXXXXXXXX
+Telegram: @yourtelegram
+GitHub: github.com/yourgithub
+
+Profile
+Passionate about technology, programming, and continuous learning. Coming from a
+medical background, I developed an interest in technology and programming. I enjoy
+learning new skills and exploring software development.
+
+Education
+- BCA, Bahra University, Shimla Hills - Pursuing
+- 12th (Medical) - 79%
+- 10th - 93%
+- School: Government Model Senior Secondary School, Khalag
+
+Achievement
+- First Position, District Level Declamation Competition
+
+Skills
+- C Programming
+- Python (Learning)
+- HTML & CSS
+- Communication Skills
+- Public Speaking
+- Teamwork
